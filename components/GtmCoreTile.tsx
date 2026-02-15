@@ -185,7 +185,7 @@ export default function GtmCoreTile() {
             icon={<MessageSquare className="w-5 h-5 text-[#00F0FF]" />}
             color="#00F0FF"
             label="Design"
-            xOffset={-120} yOffset={-80}
+            xOffset={-138} yOffset={-77}
             delay={0.8}
         />
         <SatelliteNode 
@@ -193,7 +193,7 @@ export default function GtmCoreTile() {
             icon={<Settings className="w-5 h-5 text-[#FF5E00]" />}
             color="#FF5E00"
             label="Audit"
-            xOffset={120} yOffset={-80}
+            xOffset={138} yOffset={-77}
             delay={0.9}
         />
         <SatelliteNode 
@@ -201,7 +201,7 @@ export default function GtmCoreTile() {
             icon={<Lightbulb className="w-5 h-5 text-[#FFD700]" />}
             color="#FFD700"
             label="Enablement"
-            xOffset={-120} yOffset={80}
+            xOffset={-138} yOffset={77}
             delay={1.0}
         />
         <SatelliteNode 
@@ -209,7 +209,7 @@ export default function GtmCoreTile() {
             icon={<TrendingUp className="w-5 h-5 text-[#00F0FF]" />}
             color="#00F0FF"
             label="Growth"
-            xOffset={120} yOffset={80}
+            xOffset={138} yOffset={77}
             delay={1.1}
         />
 
